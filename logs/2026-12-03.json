@@ -1,102 +1,42 @@
 {
-  "timestamp": "2026-12-03T10:28:12.918898+00:00",
-  "run_id": "983bc6e6c6",
+  "timestamp": "2026-12-03T16:45:53.517259+00:00",
+  "run_id": "ac1afdcff2",
   "market_summary": {
     "tickers_scanned": 10,
-    "buy_signals": 5,
+    "buy_signals": 2,
     "sell_signals": 2,
-    "hold_signals": 3
+    "hold_signals": 6
   },
   "signals": [
     {
-      "ticker": "BTC",
-      "latest_price": 1209.06,
-      "indicators": {
-        "sma_5": 1229.75,
-        "sma_20": 1205.2,
-        "rsi": 54.17,
-        "volatility": 0.077729,
-        "momentum": 0.0956
-      },
-      "signal": {
-        "signal": "STRONG_BUY",
-        "score": 2,
-        "reasons": [
-          "SMA5 > SMA20 (bullish)",
-          "+momentum (0.0956)"
-        ],
-        "confidence": 0.5
-      }
-    },
-    {
-      "ticker": "NVDA",
-      "latest_price": 3381.45,
-      "indicators": {
-        "sma_5": 3290.83,
-        "sma_20": 3283.68,
-        "rsi": 53.7,
-        "volatility": 0.115018,
-        "momentum": 0.0572
-      },
-      "signal": {
-        "signal": "STRONG_BUY",
-        "score": 2,
-        "reasons": [
-          "SMA5 > SMA20 (bullish)",
-          "+momentum (0.0572)"
-        ],
-        "confidence": 0.5
-      }
-    },
-    {
-      "ticker": "MSFT",
-      "latest_price": 5783.55,
-      "indicators": {
-        "sma_5": 5097.52,
-        "sma_20": 4982.9,
-        "rsi": 41.59,
-        "volatility": 0.09674,
-        "momentum": 0.2224
-      },
-      "signal": {
-        "signal": "STRONG_BUY",
-        "score": 2,
-        "reasons": [
-          "SMA5 > SMA20 (bullish)",
-          "+momentum (0.2224)"
-        ],
-        "confidence": 0.5
-      }
-    },
-    {
-      "ticker": "META",
-      "latest_price": 3344.07,
-      "indicators": {
-        "sma_5": 3286.72,
-        "sma_20": 3179.07,
-        "rsi": 49.83,
-        "volatility": 0.093027,
-        "momentum": 0.1165
-      },
-      "signal": {
-        "signal": "STRONG_BUY",
-        "score": 2,
-        "reasons": [
-          "SMA5 > SMA20 (bullish)",
-          "+momentum (0.1165)"
-        ],
-        "confidence": 0.5
-      }
-    },
-    {
       "ticker": "AMZN",
-      "latest_price": 860.32,
+      "latest_price": 3241.03,
       "indicators": {
-        "sma_5": 870.97,
-        "sma_20": 859.67,
-        "rsi": 55.19,
-        "volatility": 0.07236,
-        "momentum": 0.0058
+        "sma_5": 3104.69,
+        "sma_20": 3079.73,
+        "rsi": 50.92,
+        "volatility": 0.07177,
+        "momentum": 0.1425
+      },
+      "signal": {
+        "signal": "STRONG_BUY",
+        "score": 2,
+        "reasons": [
+          "SMA5 > SMA20 (bullish)",
+          "+momentum (0.1425)"
+        ],
+        "confidence": 0.5
+      }
+    },
+    {
+      "ticker": "BTC",
+      "latest_price": 928.15,
+      "indicators": {
+        "sma_5": 927.17,
+        "sma_20": 914.05,
+        "rsi": 49.73,
+        "volatility": 0.081029,
+        "momentum": -0.0112
       },
       "signal": {
         "signal": "BUY",
@@ -109,100 +49,160 @@
     },
     {
       "ticker": "ETH",
-      "latest_price": 3584.22,
+      "latest_price": 932.73,
       "indicators": {
-        "sma_5": 3809.13,
-        "sma_20": 3754.24,
-        "rsi": 59.43,
-        "volatility": 0.113372,
-        "momentum": -0.0644
+        "sma_5": 960.41,
+        "sma_20": 957.2,
+        "rsi": 52.04,
+        "volatility": 0.104182,
+        "momentum": -0.1101
       },
       "signal": {
         "signal": "HOLD",
         "score": 0,
         "reasons": [
           "SMA5 > SMA20 (bullish)",
-          "-momentum (-0.0644)"
+          "-momentum (-0.1101)"
         ],
         "confidence": 0.0
       }
     },
     {
       "ticker": "SOL",
-      "latest_price": 4489.47,
+      "latest_price": 1362.93,
       "indicators": {
-        "sma_5": 4969.04,
-        "sma_20": 4824.04,
-        "rsi": 54.15,
-        "volatility": 0.111979,
-        "momentum": -0.0599
+        "sma_5": 1449.15,
+        "sma_20": 1431.33,
+        "rsi": 49.97,
+        "volatility": 0.116968,
+        "momentum": -0.0336
       },
       "signal": {
         "signal": "HOLD",
         "score": 0,
         "reasons": [
           "SMA5 > SMA20 (bullish)",
-          "-momentum (-0.0599)"
-        ],
-        "confidence": 0.0
-      }
-    },
-    {
-      "ticker": "GOOG",
-      "latest_price": 1992.94,
-      "indicators": {
-        "sma_5": 2059.43,
-        "sma_20": 2056.57,
-        "rsi": 63.68,
-        "volatility": 0.090678,
-        "momentum": -0.059
-      },
-      "signal": {
-        "signal": "HOLD",
-        "score": 0,
-        "reasons": [
-          "SMA5 > SMA20 (bullish)",
-          "-momentum (-0.059)"
+          "-momentum (-0.0336)"
         ],
         "confidence": 0.0
       }
     },
     {
       "ticker": "AAPL",
-      "latest_price": 1223.02,
+      "latest_price": 3041.16,
       "indicators": {
-        "sma_5": 1166.09,
-        "sma_20": 1210.97,
-        "rsi": 49.15,
-        "volatility": 0.093211,
-        "momentum": -0.0295
+        "sma_5": 3201.39,
+        "sma_20": 3171.17,
+        "rsi": 58.7,
+        "volatility": 0.093083,
+        "momentum": -0.0529
+      },
+      "signal": {
+        "signal": "HOLD",
+        "score": 0,
+        "reasons": [
+          "SMA5 > SMA20 (bullish)",
+          "-momentum (-0.0529)"
+        ],
+        "confidence": 0.0
+      }
+    },
+    {
+      "ticker": "NVDA",
+      "latest_price": 3081.73,
+      "indicators": {
+        "sma_5": 3251.97,
+        "sma_20": 3154.63,
+        "rsi": 65.02,
+        "volatility": 0.099409,
+        "momentum": -0.0303
+      },
+      "signal": {
+        "signal": "HOLD",
+        "score": 0,
+        "reasons": [
+          "SMA5 > SMA20 (bullish)",
+          "-momentum (-0.0303)"
+        ],
+        "confidence": 0.0
+      }
+    },
+    {
+      "ticker": "TSLA",
+      "latest_price": 339.67,
+      "indicators": {
+        "sma_5": 326.16,
+        "sma_20": 326.95,
+        "rsi": 46.94,
+        "volatility": 0.075291,
+        "momentum": 0.0448
+      },
+      "signal": {
+        "signal": "HOLD",
+        "score": 0,
+        "reasons": [
+          "SMA5 < SMA20 (bearish)",
+          "+momentum (0.0448)"
+        ],
+        "confidence": 0.0
+      }
+    },
+    {
+      "ticker": "META",
+      "latest_price": 4662.82,
+      "indicators": {
+        "sma_5": 4745.57,
+        "sma_20": 4834.6,
+        "rsi": 62.43,
+        "volatility": 0.100731,
+        "momentum": 0.0528
+      },
+      "signal": {
+        "signal": "HOLD",
+        "score": 0,
+        "reasons": [
+          "SMA5 < SMA20 (bearish)",
+          "+momentum (0.0528)"
+        ],
+        "confidence": 0.0
+      }
+    },
+    {
+      "ticker": "MSFT",
+      "latest_price": 4417.38,
+      "indicators": {
+        "sma_5": 4611.57,
+        "sma_20": 4717.54,
+        "rsi": 35.88,
+        "volatility": 0.072283,
+        "momentum": -0.0706
       },
       "signal": {
         "signal": "STRONG_SELL",
         "score": -2,
         "reasons": [
           "SMA5 < SMA20 (bearish)",
-          "-momentum (-0.0295)"
+          "-momentum (-0.0706)"
         ],
         "confidence": 0.5
       }
     },
     {
-      "ticker": "TSLA",
-      "latest_price": 2090.19,
+      "ticker": "GOOG",
+      "latest_price": 4451.54,
       "indicators": {
-        "sma_5": 2037.17,
-        "sma_20": 2080.1,
-        "rsi": 53.71,
-        "volatility": 0.076967,
-        "momentum": -0.0267
+        "sma_5": 4785.83,
+        "sma_20": 4858.67,
+        "rsi": 53.45,
+        "volatility": 0.083928,
+        "momentum": -0.0433
       },
       "signal": {
         "signal": "STRONG_SELL",
         "score": -2,
         "reasons": [
           "SMA5 < SMA20 (bearish)",
-          "-momentum (-0.0267)"
+          "-momentum (-0.0433)"
         ],
         "confidence": 0.5
       }
@@ -211,64 +211,64 @@
   "delta": {
     "status": "compared",
     "deltas": {
-      "BTC": {
-        "today_signal": "STRONG_BUY",
-        "yesterday_signal": "STRONG_BUY",
-        "price_change_pct": -65.94,
-        "signal_changed": false
-      },
-      "NVDA": {
-        "today_signal": "STRONG_BUY",
-        "yesterday_signal": "HOLD",
-        "price_change_pct": 51.84,
-        "signal_changed": true
-      },
-      "MSFT": {
-        "today_signal": "STRONG_BUY",
-        "yesterday_signal": "SELL",
-        "price_change_pct": 41.02,
-        "signal_changed": true
-      },
-      "META": {
-        "today_signal": "STRONG_BUY",
-        "yesterday_signal": "SELL",
-        "price_change_pct": 358.64,
-        "signal_changed": true
-      },
       "AMZN": {
-        "today_signal": "BUY",
+        "today_signal": "STRONG_BUY",
         "yesterday_signal": "BUY",
-        "price_change_pct": 382.59,
-        "signal_changed": false
+        "price_change_pct": 1718.05,
+        "signal_changed": true
+      },
+      "BTC": {
+        "today_signal": "BUY",
+        "yesterday_signal": "STRONG_BUY",
+        "price_change_pct": -73.86,
+        "signal_changed": true
       },
       "ETH": {
         "today_signal": "HOLD",
         "yesterday_signal": "STRONG_SELL",
-        "price_change_pct": 17082.26,
+        "price_change_pct": 4371.38,
         "signal_changed": true
       },
       "SOL": {
         "today_signal": "HOLD",
         "yesterday_signal": "HOLD",
-        "price_change_pct": -6.04,
-        "signal_changed": false
-      },
-      "GOOG": {
-        "today_signal": "HOLD",
-        "yesterday_signal": "HOLD",
-        "price_change_pct": -38.73,
+        "price_change_pct": -71.48,
         "signal_changed": false
       },
       "AAPL": {
-        "today_signal": "STRONG_SELL",
+        "today_signal": "HOLD",
         "yesterday_signal": "HOLD",
-        "price_change_pct": -66.67,
-        "signal_changed": true
+        "price_change_pct": -17.13,
+        "signal_changed": false
+      },
+      "NVDA": {
+        "today_signal": "HOLD",
+        "yesterday_signal": "HOLD",
+        "price_change_pct": 38.38,
+        "signal_changed": false
       },
       "TSLA": {
+        "today_signal": "HOLD",
+        "yesterday_signal": "SELL",
+        "price_change_pct": -91.17,
+        "signal_changed": true
+      },
+      "META": {
+        "today_signal": "HOLD",
+        "yesterday_signal": "SELL",
+        "price_change_pct": 539.5,
+        "signal_changed": true
+      },
+      "MSFT": {
         "today_signal": "STRONG_SELL",
         "yesterday_signal": "SELL",
-        "price_change_pct": -45.65,
+        "price_change_pct": 7.71,
+        "signal_changed": true
+      },
+      "GOOG": {
+        "today_signal": "STRONG_SELL",
+        "yesterday_signal": "HOLD",
+        "price_change_pct": 36.87,
         "signal_changed": true
       }
     }
